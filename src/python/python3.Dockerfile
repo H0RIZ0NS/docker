@@ -1,6 +1,6 @@
 ########################################################################
 
-FROM alpine:3.20.3 AS release
+FROM alpine:3.25.1 AS release
 
 LABEL \
   org.opencontainers.image.authors="Fabien Schurter" \
