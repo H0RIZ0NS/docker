@@ -20,6 +20,14 @@ services:
       target: release
     <<: *stateless
 
+  frankenphp:
+    image: ${DOCKER_IMAGE_PREFIX?:}/frankenphp:onbuild
+    build:
+      context: src/php
+      dockerfile: frankenphp.Dockerfile
+      target: release
+    <<: *stateless
+
   node20:
     image: ${DOCKER_IMAGE_PREFIX?:}/node:20-onbuild
     build:
